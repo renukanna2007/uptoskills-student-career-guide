@@ -3,7 +3,12 @@ A student guide to discovering career opportunities and developing employability
 
 # UptoSkills: Helping Students Build Skills and Become Career-Ready
 
-\<p align="center">   \<a href="[https://uptoskills.com](https://uptoskills.com)">     \<img src="[https://img.shields.io/badge/Visit-UptoSkills%20Portal-7B2CF5?style=for-the-badge](https://img.shields.io/badge/Visit-UptoSkills%20Portal-7B2CF5?style=for-the-badge)" alt="Visit UptoSkills Portal"/>   \</a> \</p>
+In today's competitive world, students need more than academic knowledge to become job-ready. They need practical skills, career guidance, interview preparation, and access to opportunities.
 
-**Explore the official portal:** [https://uptoskills.com](https://uptoskills.com)
+The **[UptoSkills platform](https://uptoskills.com)** provides various opportunities and resources to help students and freshers improve their skills, explore career paths, participate in learning activities, and prepare for employment.
 
+With its mission, **"Let's Make Freshers Employable!"**, UptoSkills aims to bridge the gap between academic learning and industry expectations.
+
+Students can explore the platform and discover opportunities to support their career development.
+
+**Explore UptoSkills:** [Visit the official UptoSkills platform](https://uptoskills.com)
